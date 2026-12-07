@@ -57,11 +57,6 @@ I'm a **Senior Software Engineer** with **~5 years** of experience building prod
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Santosh1501&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Santosh1501&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Santosh1501&hide_border=true&theme=tokyonight" alt="Contribution streak" />
 </p>
 
