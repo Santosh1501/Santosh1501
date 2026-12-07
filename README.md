@@ -8,6 +8,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/santosh-panda-828524b4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Bengaluru%2C%20India-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location: Bengaluru, India" />
 </p>
 
